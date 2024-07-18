@@ -9,3 +9,8 @@
 creates timer for sender counting specified time.
 
 
+## /reloadClockUtil
+**Needed permission:** clockUtilities.reload
+
+reloads config file
+
