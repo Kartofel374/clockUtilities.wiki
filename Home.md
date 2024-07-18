@@ -2,7 +2,9 @@ Welcome to the clockUtilities wiki!
 Here you can learn about command and permissions!
 
 Commands:
-[/timer](https://github.com/Kartofel374/clockUtilities/wiki/Commands#timer)
+
+* [/timer](https://github.com/Kartofel374/clockUtilities/wiki/Commands#timer)
 
 Permissions:
-clockUtilities.timer
+
+* clockUtilities.timer
