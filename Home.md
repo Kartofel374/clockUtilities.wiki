@@ -7,4 +7,4 @@ Commands:
 
 Permissions:
 
-* clockUtilities.timer
+* [clockUtilities.timer](https://github.com/Kartofel374/clockUtilities/wiki/Permissions#clockutilitiestimer)
